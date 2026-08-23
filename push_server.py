@@ -66,7 +66,7 @@ NEW_ALERT_WINDOW_MINUTES = 10     # wider than the poll interval, on purpose
 
 DB_PATH = Path("/var/data/push_registrations.sqlite3")  # Render disk mount point
 
-APNS_KEY_ID = "U33M9W2W87"          # confirmed 2026-08-19
+APNS_KEY_ID = "HJTM73J5VN"          # confirmed 2026-08-23 (replaces U33M9W2W87, revoked after accidental exposure)          # confirmed 2026-08-19
 APNS_TEAM_ID = "23FKP355YN"
 APNS_TOPIC = "org.lubbocklights.news"
 APNS_HOST = "api.push.apple.com"    # production; api.sandbox.push.apple.com for dev builds
